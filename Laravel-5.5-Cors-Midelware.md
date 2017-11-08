@@ -1,1 +1,1 @@
-Cors is a Midleware for Api based appication with File Upload system in this Api. It remove origin warning message in clientend browsers. 
+Cors is a Midleware for Api based appication with File Upload system in this Api. It remove origin warning message in clientend browsers. you can find this CORS.php in laravel-cors brance. 
